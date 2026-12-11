@@ -1,0 +1,7 @@
+PyMuPDF==1.27.2.3
+langextract==1.6.0
+langextract-docling==1.6.1
+docling==2.125.0
+docling-core==2.94.1
+tabulate==0.9.0
+pandas==3.0.2
