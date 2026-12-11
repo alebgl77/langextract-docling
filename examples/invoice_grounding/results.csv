@@ -1,0 +1,145 @@
+case,method,expected,page,cell,value,source_page,source_box,outcome
+fr-FR-summary-unique-1,known,"1 579,72",1,B5,"1 579,72",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-unique-1,unique_only,"1 579,72",1,B5,"1 579,72",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-unique-1,label,"1 579,72",1,B5,"1 579,72",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-unique-2,known,"1 471,84",1,B5,"1 471,84",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-unique-2,unique_only,"1 471,84",1,B5,"1 471,84",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-unique-2,label,"1 471,84",1,B5,"1 471,84",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-unique-3,known,"1 376,21",1,B5,"1 376,21",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-unique-3,unique_only,"1 376,21",1,B5,"1 376,21",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-unique-3,label,"1 376,21",1,B5,"1 376,21",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-unique-4,known,"1 780,76",1,B5,"1 780,76",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-unique-4,unique_only,"1 780,76",1,B5,"1 780,76",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-unique-4,label,"1 780,76",1,B5,"1 780,76",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-repeated-1,known,"1 579,72",1,B5,"1 579,72",1,498.188 420.175 541.000 435.289,wrong_cell
+fr-FR-summary-repeated-1,unique_only,"1 579,72",1,B5,"1 579,72",,,no_location
+fr-FR-summary-repeated-1,label,"1 579,72",1,B5,"1 579,72",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-repeated-2,known,"1 471,84",1,B5,"1 471,84",1,498.188 420.175 541.000 435.289,wrong_cell
+fr-FR-summary-repeated-2,unique_only,"1 471,84",1,B5,"1 471,84",,,no_location
+fr-FR-summary-repeated-2,label,"1 471,84",1,B5,"1 471,84",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-repeated-3,known,"1 376,21",1,B5,"1 376,21",1,498.188 420.175 541.000 435.289,wrong_cell
+fr-FR-summary-repeated-3,unique_only,"1 376,21",1,B5,"1 376,21",,,no_location
+fr-FR-summary-repeated-3,label,"1 376,21",1,B5,"1 376,21",1,498.188 648.230 541.000 663.377,correct
+fr-FR-summary-repeated-4,known,"1 780,76",1,B5,"1 780,76",1,498.188 420.175 541.000 435.289,wrong_cell
+fr-FR-summary-repeated-4,unique_only,"1 780,76",1,B5,"1 780,76",,,no_location
+fr-FR-summary-repeated-4,label,"1 780,76",1,B5,"1 780,76",1,498.188 648.230 541.000 663.377,correct
+fr-FR-ledger-unique-1,known,"1 579,72",1,B1,"1 579,72",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-unique-1,unique_only,"1 579,72",1,B1,"1 579,72",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-unique-1,label,"1 579,72",1,B1,"1 579,72",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-unique-2,known,"1 471,84",1,B1,"1 471,84",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-unique-2,unique_only,"1 471,84",1,B1,"1 471,84",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-unique-2,label,"1 471,84",1,B1,"1 471,84",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-unique-3,known,"1 376,21",1,B1,"1 376,21",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-unique-3,unique_only,"1 376,21",1,B1,"1 376,21",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-unique-3,label,"1 376,21",1,B1,"1 376,21",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-unique-4,known,"1 780,76",1,B1,"1 780,76",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-unique-4,unique_only,"1 780,76",1,B1,"1 780,76",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-unique-4,label,"1 780,76",1,B1,"1 780,76",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-repeated-1,known,"1 579,72",1,B1,"1 579,72",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-repeated-1,unique_only,"1 579,72",1,B1,"1 579,72",,,no_location
+fr-FR-ledger-repeated-1,label,"1 579,72",1,B1,"1 579,72",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-repeated-2,known,"1 471,84",1,B1,"1 471,84",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-repeated-2,unique_only,"1 471,84",1,B1,"1 471,84",,,no_location
+fr-FR-ledger-repeated-2,label,"1 471,84",1,B1,"1 471,84",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-repeated-3,known,"1 376,21",1,B1,"1 376,21",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-repeated-3,unique_only,"1 376,21",1,B1,"1 376,21",,,no_location
+fr-FR-ledger-repeated-3,label,"1 376,21",1,B1,"1 376,21",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-repeated-4,known,"1 780,76",1,B1,"1 780,76",1,498.188 185.230 541.000 200.377,correct
+fr-FR-ledger-repeated-4,unique_only,"1 780,76",1,B1,"1 780,76",,,no_location
+fr-FR-ledger-repeated-4,label,"1 780,76",1,B1,"1 780,76",1,498.188 185.230 541.000 200.377,correct
+fr-FR-multipage-unique-1,known,"5 581,00",2,B5,"5 581,00",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-unique-1,unique_only,"5 581,00",2,B5,"5 581,00",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-unique-1,label,"5 581,00",2,B5,"5 581,00",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-unique-2,known,"6 026,38",2,B5,"6 026,38",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-unique-2,unique_only,"6 026,38",2,B5,"6 026,38",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-unique-2,label,"6 026,38",2,B5,"6 026,38",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-unique-3,known,"5 871,36",2,B5,"5 871,36",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-unique-3,unique_only,"5 871,36",2,B5,"5 871,36",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-unique-3,label,"5 871,36",2,B5,"5 871,36",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-unique-4,known,"6 256,05",2,B5,"6 256,05",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-unique-4,unique_only,"6 256,05",2,B5,"6 256,05",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-unique-4,label,"6 256,05",2,B5,"6 256,05",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-repeated-1,known,"5 581,00",2,B5,"5 581,00",1,498.188 185.175 541.000 200.289,wrong_page
+fr-FR-multipage-repeated-1,unique_only,"5 581,00",2,B5,"5 581,00",,,no_location
+fr-FR-multipage-repeated-1,label,"5 581,00",2,B5,"5 581,00",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-repeated-2,known,"6 026,38",2,B5,"6 026,38",1,498.188 185.175 541.000 200.289,wrong_page
+fr-FR-multipage-repeated-2,unique_only,"6 026,38",2,B5,"6 026,38",,,no_location
+fr-FR-multipage-repeated-2,label,"6 026,38",2,B5,"6 026,38",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-repeated-3,known,"5 871,36",2,B5,"5 871,36",1,498.188 185.175 541.000 200.289,wrong_page
+fr-FR-multipage-repeated-3,unique_only,"5 871,36",2,B5,"5 871,36",,,no_location
+fr-FR-multipage-repeated-3,label,"5 871,36",2,B5,"5 871,36",2,498.188 648.230 541.000 663.377,correct
+fr-FR-multipage-repeated-4,known,"6 256,05",2,B5,"6 256,05",1,498.188 185.175 541.000 200.289,wrong_page
+fr-FR-multipage-repeated-4,unique_only,"6 256,05",2,B5,"6 256,05",,,no_location
+fr-FR-multipage-repeated-4,label,"6 256,05",2,B5,"6 256,05",2,498.188 648.230 541.000 663.377,correct
+es-MX-summary-unique-1,known,"1,523.20",1,B5,"1,523.20",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-unique-1,unique_only,"1,523.20",1,B5,"1,523.20",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-unique-1,label,"1,523.20",1,B5,"1,523.20",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-unique-2,known,"1,418.40",1,B5,"1,418.40",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-unique-2,unique_only,"1,418.40",1,B5,"1,418.40",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-unique-2,label,"1,418.40",1,B5,"1,418.40",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-unique-3,known,"1,325.43",1,B5,"1,325.43",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-unique-3,unique_only,"1,325.43",1,B5,"1,325.43",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-unique-3,label,"1,325.43",1,B5,"1,325.43",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-unique-4,known,"1,715.97",1,B5,"1,715.97",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-unique-4,unique_only,"1,715.97",1,B5,"1,715.97",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-unique-4,label,"1,715.97",1,B5,"1,715.97",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-repeated-1,known,"1,523.20",1,B5,"1,523.20",1,498.188 420.175 541.000 435.289,wrong_cell
+es-MX-summary-repeated-1,unique_only,"1,523.20",1,B5,"1,523.20",,,no_location
+es-MX-summary-repeated-1,label,"1,523.20",1,B5,"1,523.20",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-repeated-2,known,"1,418.40",1,B5,"1,418.40",1,498.188 420.175 541.000 435.289,wrong_cell
+es-MX-summary-repeated-2,unique_only,"1,418.40",1,B5,"1,418.40",,,no_location
+es-MX-summary-repeated-2,label,"1,418.40",1,B5,"1,418.40",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-repeated-3,known,"1,325.43",1,B5,"1,325.43",1,498.188 420.175 541.000 435.289,wrong_cell
+es-MX-summary-repeated-3,unique_only,"1,325.43",1,B5,"1,325.43",,,no_location
+es-MX-summary-repeated-3,label,"1,325.43",1,B5,"1,325.43",1,498.188 648.230 541.000 663.377,correct
+es-MX-summary-repeated-4,known,"1,715.97",1,B5,"1,715.97",1,498.188 420.175 541.000 435.289,wrong_cell
+es-MX-summary-repeated-4,unique_only,"1,715.97",1,B5,"1,715.97",,,no_location
+es-MX-summary-repeated-4,label,"1,715.97",1,B5,"1,715.97",1,498.188 648.230 541.000 663.377,correct
+es-MX-ledger-unique-1,known,"1,523.20",1,B1,"1,523.20",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-unique-1,unique_only,"1,523.20",1,B1,"1,523.20",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-unique-1,label,"1,523.20",1,B1,"1,523.20",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-unique-2,known,"1,418.40",1,B1,"1,418.40",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-unique-2,unique_only,"1,418.40",1,B1,"1,418.40",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-unique-2,label,"1,418.40",1,B1,"1,418.40",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-unique-3,known,"1,325.43",1,B1,"1,325.43",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-unique-3,unique_only,"1,325.43",1,B1,"1,325.43",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-unique-3,label,"1,325.43",1,B1,"1,325.43",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-unique-4,known,"1,715.97",1,B1,"1,715.97",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-unique-4,unique_only,"1,715.97",1,B1,"1,715.97",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-unique-4,label,"1,715.97",1,B1,"1,715.97",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-repeated-1,known,"1,523.20",1,B1,"1,523.20",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-repeated-1,unique_only,"1,523.20",1,B1,"1,523.20",,,no_location
+es-MX-ledger-repeated-1,label,"1,523.20",1,B1,"1,523.20",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-repeated-2,known,"1,418.40",1,B1,"1,418.40",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-repeated-2,unique_only,"1,418.40",1,B1,"1,418.40",,,no_location
+es-MX-ledger-repeated-2,label,"1,418.40",1,B1,"1,418.40",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-repeated-3,known,"1,325.43",1,B1,"1,325.43",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-repeated-3,unique_only,"1,325.43",1,B1,"1,325.43",,,no_location
+es-MX-ledger-repeated-3,label,"1,325.43",1,B1,"1,325.43",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-repeated-4,known,"1,715.97",1,B1,"1,715.97",1,498.188 185.230 541.000 200.377,correct
+es-MX-ledger-repeated-4,unique_only,"1,715.97",1,B1,"1,715.97",,,no_location
+es-MX-ledger-repeated-4,label,"1,715.97",1,B1,"1,715.97",1,498.188 185.230 541.000 200.377,correct
+es-MX-multipage-unique-1,known,"5,391.11",2,B5,"5,391.11",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-unique-1,unique_only,"5,391.11",2,B5,"5,391.11",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-unique-1,label,"5,391.11",2,B5,"5,391.11",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-unique-2,known,"5,821.12",2,B5,"5,821.12",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-unique-2,unique_only,"5,821.12",2,B5,"5,821.12",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-unique-2,label,"5,821.12",2,B5,"5,821.12",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-unique-3,known,"5,670.74",2,B5,"5,670.74",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-unique-3,unique_only,"5,670.74",2,B5,"5,670.74",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-unique-3,label,"5,670.74",2,B5,"5,670.74",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-unique-4,known,"6,042.08",2,B5,"6,042.08",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-unique-4,unique_only,"6,042.08",2,B5,"6,042.08",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-unique-4,label,"6,042.08",2,B5,"6,042.08",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-repeated-1,known,"5,391.11",2,B5,"5,391.11",1,498.188 185.175 541.000 200.289,wrong_page
+es-MX-multipage-repeated-1,unique_only,"5,391.11",2,B5,"5,391.11",,,no_location
+es-MX-multipage-repeated-1,label,"5,391.11",2,B5,"5,391.11",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-repeated-2,known,"5,821.12",2,B5,"5,821.12",1,498.188 185.175 541.000 200.289,wrong_page
+es-MX-multipage-repeated-2,unique_only,"5,821.12",2,B5,"5,821.12",,,no_location
+es-MX-multipage-repeated-2,label,"5,821.12",2,B5,"5,821.12",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-repeated-3,known,"5,670.74",2,B5,"5,670.74",1,498.188 185.175 541.000 200.289,wrong_page
+es-MX-multipage-repeated-3,unique_only,"5,670.74",2,B5,"5,670.74",,,no_location
+es-MX-multipage-repeated-3,label,"5,670.74",2,B5,"5,670.74",2,498.188 648.230 541.000 663.377,correct
+es-MX-multipage-repeated-4,known,"6,042.08",2,B5,"6,042.08",1,498.188 185.175 541.000 200.289,wrong_page
+es-MX-multipage-repeated-4,unique_only,"6,042.08",2,B5,"6,042.08",,,no_location
+es-MX-multipage-repeated-4,label,"6,042.08",2,B5,"6,042.08",2,498.188 648.230 541.000 663.377,correct
